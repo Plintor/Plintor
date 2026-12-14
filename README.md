@@ -38,8 +38,6 @@ Open to custom projects.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="46" alt="Linux" title="Linux" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="46" alt="Visual Studio Code" title="Visual Studio Code" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" width="46" alt="Microsoft Visual Studio" title="Microsoft Visual Studio" />
 </p>
 
 ## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%238B5CF6" width="22" valign="middle" alt="" /> &nbsp;GitHub stats
