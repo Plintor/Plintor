@@ -58,6 +58,6 @@ Open to custom projects.
   <img src="https://img.shields.io/badge/GitHub-Plintor-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=2A0E9E" alt="GitHub" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/Discord-minister__kristalik-8B5CF6?style=for-the-badge&logo=discord&logoColor=white&labelColor=2A0E9E" alt="Discord: minister_kristalik" />
+<img src="https://img.shields.io/badge/Discord-minister_kristallik-8B5CF6?style=for-the-badge&logo=discord&logoColor=white&labelColor=2A0E9E" alt="Discord: minister_kristallik" />
 
 </div>
