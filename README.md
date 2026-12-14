@@ -45,7 +45,7 @@ Open to custom projects.
 <div align="center">
 
 <a href="https://github.com/Plintor">
-  <img width="100%" src="assets/stats.png" alt="Plintor — GitHub stats" />
+  <img width="100%" src="assets/stats.png?v=1" alt="Plintor — GitHub stats" />
 </a>
 
 </div>
