@@ -4,7 +4,19 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%238B5CF6" width="22" valign="middle" alt="" /> &nbsp;Обо мне / About Me
 
-ПРО МЯ
+Я разработчик который занимается ботами и утилитами. Основные языки Python и Java, на них я пишу и небольшие скрипты, и более крупные программы
+
+Так же интересны боты для Discord/Telegram и проекты, связанные с Minecaft а именно моддинг, серверные утилиты и боты на базе Mineflayer. Также я занимаюсь разработкой Android приложений, криптографией и базовым реверс-инжинирингом.
+
+Открыт к индивидуальным задачам.
+
+I'm a developer who works on bots and utilities. My main languages are Python and Java, which I use for both small scripts and larger programs.
+
+I'm also interested in Discord and Telegram bots and Minecraft projects, specifically modding, server utilities, and bots built on Mineflayer. I also develop Android apps, work with cryptography, and do basic reverse engineering.
+
+Open to custom projects.
+
+
 
 ## <img src="https://api.iconify.design/lucide/code.svg?color=%238B5CF6" width="22" valign="middle" alt="" /> &nbsp;Стек / Stack
 
