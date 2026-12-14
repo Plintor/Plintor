@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import math
 import os
 import random
 import urllib.error
@@ -142,7 +143,21 @@ def draw_tile(draw, x, y, w, h, value, label):
     draw.text((x + w / 2, y + 78), label, font=pixel(30), fill=DIM + (255,), anchor="mm")
 
 
-def smooth_path(points: list[tuple[float, float]], samples: int = 16) -> list[tuple[float, float]]:
+def smooth_values(values: list[int], sigma: float = 1.4) -> list[float]:
+    radius = max(1, round(sigma * 2))
+    weights = [math.exp(-(k * k) / (2 * sigma * sigma)) for k in range(-radius, radius + 1)]
+    total = sum(weights)
+    last = len(values) - 1
+    smooth = []
+    for i, _ in enumerate(values):
+        acc = 0.0
+        for k in range(-radius, radius + 1):
+            acc += values[min(last, max(0, i + k))] * weights[k + radius]
+        smooth.append(acc / total)
+    return smooth
+
+
+def smooth_path(points: list[tuple[float, float]], samples: int = 32) -> list[tuple[float, float]]:
     if len(points) < 3:
         return points
     ext = [points[0]] + points + [points[-1]]
@@ -170,7 +185,9 @@ def draw_chart(canvas, data):
 
     months = data["months"]
     keys = sorted(months)
-    values = [months[k] for k in keys]
+    raw = [months[k] for k in keys]
+    smoothed = smooth_values(raw)
+    values = [(value + smooth) / 2 for value, smooth in zip(raw, smoothed)]
     peak = max(values) or 1
 
     for frac in (0.0, 0.5, 1.0):
